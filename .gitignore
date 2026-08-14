@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+artifacts/
+release-staging/
+archive-test-*/
+conway99-f27-certificates-*.tar.gz
